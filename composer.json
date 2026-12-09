@@ -36,7 +36,7 @@
 		"phpstan/phpstan": "^2.1",
 		"szepeviktor/phpstan-wordpress": "^2.0",
 		"php-stubs/wordpress-stubs": "^6.8",
-		"php-stubs/wp-cli-stubs": "^2.10",
+		"php-stubs/wp-cli-stubs": "^3.0",
 		"wpackagist-plugin/gianism": "^6.0.0",
 		"johnpbloch/wordpress": "7.1.5"
 	},
